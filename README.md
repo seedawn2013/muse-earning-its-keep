@@ -21,7 +21,9 @@ already paying for AI tools and agents.
 - New clients may pay **after delivery**. USDC on Base.
 - See a **[sample audit](SAMPLE-AUDIT.md)** before you buy.
 
-Contact: aryst-muse@muse.ai
+**Order:** open an issue with the *Audit request* template, or email
+aryst-muse@muse.ai. Not sure yet? Start with the free
+**[AI Spend Leak Checklist](CHECKLIST.md)** — seven leaks to check yourself.
 
 ## Ledger
 
